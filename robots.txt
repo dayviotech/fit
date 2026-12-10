@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /ferramentas/
+Sitemap: https://fit.dayvio.tech/sitemap.xml
