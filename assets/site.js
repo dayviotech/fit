@@ -78,7 +78,7 @@
       { eu: 'Quem está devendo?' },
       { ele: '1 mensalidade em atraso:<br><b>Diego Nunes</b>, R$ 420,00, venceu há 6 dias.' },
       { eu: 'O Diego pagou hoje, pode marcar' },
-      { ele: 'Confira antes de confirmar:', card: ['Marcar como paga', 'Aluno: Diego Nunes<br>Valor: R$ 420,00 · vencimento 19/11'] },
+      { ele: 'Confira antes de confirmar:', card: ['Marcar como paga', 'Aluno: Diego Nunes<br>Valor: R$ 420,00 · vencimento 04/12'] },
       { aperta: true },
       { ele: '<span class="ok">✓ Pronto.</span> Marquei a mensalidade do Diego como paga.' }
     ],
@@ -92,7 +92,7 @@
       { eu: 'O que tenho na agenda amanhã?' },
       { ele: 'Amanhã você tem 3 aulas presenciais:<br>17:00 Ana Paula Ribeiro<br>18:15 Bruno Carvalho<br>19:30 Diego Nunes' },
       { eu: 'Tem algum pedido pendente?' },
-      { ele: 'Juliana Freitas pediu para remarcar a aula de quarta para quinta, 18:00.', card: ['Aprovar remarcação', 'Juliana Freitas<br>Qua 17:00 → Qui 18:00'] },
+      { ele: 'Juliana Freitas pediu para trocar a aula de segunda, 09:00, por terça, 10:00.', card: ['Aprovar remarcação', 'Juliana Freitas<br>Seg 14/12 09:00 → Ter 15/12 10:00'] },
       { aperta: true },
       { ele: '<span class="ok">✓ Remarcado.</span> Avisei a Juliana pelo app.' }
     ]
