@@ -246,15 +246,15 @@ menu: inicio
 
 <!-- 08 DAVY -->
 <section id="davy" aria-labelledby="davy-t">
-  <div class="wrap davy" data-davy>
+  <div class="wrap davy">
     <div>
       <p class="eyebrow">Inteligência artificial</p>
       <h2 class="h-sec" id="davy-t">Conheça o Davy. Inteligência que trabalha com você.</h2>
       <p class="lead">Pergunte em português, como falaria com um assistente. O Davy consulta seus dados, prepara a ação e espera o seu “confirmar”. Nada muda sem você.</p>
-      <div class="davy-abas" role="tablist" aria-label="Exemplos de conversa">
-        <button role="tab" id="aba-1" aria-controls="conv-1" aria-selected="true">Mensalidades</button>
-        <button role="tab" id="aba-2" aria-controls="conv-2" aria-selected="false" tabindex="-1">Treino de planilha</button>
-        <button role="tab" id="aba-3" aria-controls="conv-3" aria-selected="false" tabindex="-1">Agenda</button>
+      <div class="davy-abas" role="group" aria-label="Escolha um exemplo de conversa">
+        <button type="button" data-cena="0" aria-pressed="true">Mensalidades</button>
+        <button type="button" data-cena="1" aria-pressed="false">Treino de planilha</button>
+        <button type="button" data-cena="2" aria-pressed="false">Agenda</button>
       </div>
       <ul class="davy-pontos">
         <li><b>Consulta</b><span>Alunos, mensalidades, treinos, agenda e pedidos.</span></li>
@@ -264,36 +264,11 @@ menu: inicio
       </ul>
       <p class="nota" style="margin-top:22px">Davy está nos planos Plus (20 mensagens por dia) e Pro (40 por dia). Ele apoia o seu trabalho e não substitui sua avaliação técnica.</p>
     </div>
-    <div>
-      <div class="conversa" role="tabpanel" id="conv-1" aria-labelledby="aba-1">
-        <div class="conversa-cab"><img src="/assets/marca/davy.webp" alt="" width="42" height="42"><div><b>Davy</b><small>assistente com IA · pede confirmação</small></div></div>
-        <div class="msg eu">Quem está devendo?</div>
-        <div class="msg ele">1 mensalidade em atraso:<br>Diego Nunes, R$ 420,00, venceu há 6 dias.</div>
-        <div class="msg eu">O Diego pagou hoje, pode marcar</div>
-        <div class="msg ele">Confira antes de confirmar:
-          <div class="confirma"><b>Marcar como paga</b>Aluno: Diego Nunes<br>Valor: R$ 420,00 · vencimento 19/11</div>
-          <div class="acoes"><span>Cancelar</span><span class="sim">Confirmar</span></div>
-        </div>
-        <p class="nota">Exemplo com dados de demonstração</p>
-      </div>
-      <div class="conversa" role="tabpanel" id="conv-2" aria-labelledby="aba-2" hidden>
-        <div class="conversa-cab"><img src="/assets/marca/davy.webp" alt="" width="42" height="42"><div><b>Davy</b><small>assistente com IA · pede confirmação</small></div></div>
-        <div class="msg eu">📎 treino-juliana.xlsx<br>Monta o treino da Juliana com esta planilha</div>
-        <div class="msg ele">Li a planilha e preparei o treino da Juliana. Confira antes de confirmar:
-          <div class="confirma"><b>Criar treino</b>Programa: Força e Definição<br>Quarta: Pernas e Glúteos · Sexta: Costas e Bíceps · Sábado: Peito e Ombros<br>Ex.: Agachamento Livre 4×10, 30 kg, descanso 60 s</div>
-          <div class="acoes"><span>Cancelar</span><span class="sim">Confirmar</span></div>
-        </div>
-        <div class="msg ele">Treino criado para Juliana Freitas. Já está no app dela.</div>
-        <p class="nota">Exemplo com dados de demonstração</p>
-      </div>
-      <div class="conversa" role="tabpanel" id="conv-3" aria-labelledby="aba-3" hidden>
-        <div class="conversa-cab"><img src="/assets/marca/davy.webp" alt="" width="42" height="42"><div><b>Davy</b><small>assistente com IA · pede confirmação</small></div></div>
-        <div class="msg eu">O que tenho na agenda amanhã?</div>
-        <div class="msg ele">Amanhã você tem 3 aulas presenciais:<br>17:00 Ana Paula Ribeiro<br>18:15 Bruno Carvalho<br>19:30 Diego Nunes</div>
-        <div class="msg eu">Tem solicitação pendente?</div>
-        <div class="msg ele">Sim: Juliana Freitas pediu para remarcar a aula de quarta. Quer que eu prepare a resposta para você aprovar?</div>
-        <p class="nota">Exemplo com dados de demonstração</p>
-      </div>
+    <div class="chat-cel" id="davy-chat" aria-live="polite">
+      <div class="chat-topo"><img src="/assets/marca/davy.webp" alt="" width="40" height="40"><div><b>Davy</b><small id="davy-status">assistente com IA</small></div><button type="button" class="chat-pausa" id="davy-pausa" aria-label="Pausar animação">❚❚</button></div>
+      <div class="chat-msgs" id="davy-msgs"></div>
+      <div class="chat-input"><span id="davy-digitando" class="chat-campo">Escreva um pedido…</span><span class="chat-enviar" aria-hidden="true">↑</span></div>
+      <p class="nota chat-nota">Animação com dados de demonstração</p>
     </div>
   </div>
 </section>
@@ -388,17 +363,7 @@ menu: inicio
     <div>
       <p class="eyebrow">Demonstração</p>
       <h2 class="h-sec" id="demo-t">Veja os dois apps funcionando.</h2>
-      <p class="lead">1 minuto e 44 segundos, com telas reais e dados de demonstração. Toque num capítulo para ir direto.</p>
-      <ul class="capitulos">
-        <li><button type="button" data-t="6"><span class="t">0:06</span>O aluno abre o app e faz o check-in</button></li>
-        <li><button type="button" data-t="15"><span class="t">0:15</span>Treino com vídeo, séries e carga</button></li>
-        <li><button type="button" data-t="32"><span class="t">0:32</span>Desafios, ranking e painel do personal</button></li>
-        <li><button type="button" data-t="42"><span class="t">0:42</span>Financeiro, Pix e o Davy</button></li>
-        <li><button type="button" data-t="58"><span class="t">0:58</span>Agenda, anamnese e alertas</button></li>
-        <li><button type="button" data-t="70"><span class="t">1:10</span>Avaliação por foto com IA</button></li>
-        <li><button type="button" data-t="79"><span class="t">1:19</span>Treino montado a partir de planilha</button></li>
-        <li><button type="button" data-t="92"><span class="t">1:32</span>Tudo com a sua marca</button></li>
-      </ul>
+      <p class="lead">Os dois apps lado a lado: o que o personal faz e o que o aluno vê, com telas reais e dados de demonstração.</p>
     </div>
     <div class="demo-player">
       <div class="cel"><video id="video-demo" controls playsinline preload="none" poster="/assets/video/demo-capa.webp" width="720" height="1280"><source src="/assets/video/demo-dayvio-fit.mp4" type="video/mp4">Seu navegador não reproduz vídeo.</video></div>

@@ -387,3 +387,33 @@ table.comp{width:100%;border-collapse:collapse;min-width:560px;font-size:15px}
 .hero h1{font-size:clamp(36px,4.5vw,62px);line-height:.98}
 .conector{display:none}
 .conversa[hidden],[hidden]{display:none!important}
+/* Davy: conversa animada */
+.davy-abas button[aria-pressed="true"]{background:var(--texto);color:var(--preto);border-color:var(--texto)}
+.chat-cel{justify-self:center;width:100%;max-width:400px;height:620px;background:var(--grafite);border:1px solid var(--linha);border-radius:34px;padding:16px;display:flex;flex-direction:column;box-shadow:0 0 0 9px #1B1B1E,0 0 0 10px #2E2E33,0 40px 80px rgba(0,0,0,.55);position:relative}
+.chat-topo{display:flex;align-items:center;gap:12px;padding:4px 4px 14px;border-bottom:1px solid var(--linha)}
+.chat-topo img{width:40px;height:40px;border-radius:50%;object-fit:cover;object-position:50% 18%;background:var(--grafite-2)}
+.chat-topo b{display:block;font:700 16px/1.1 var(--f-display)}
+.chat-topo small{font:500 12px/1.2 var(--f-mono);color:var(--texto-3)}
+.chat-topo small.on{color:var(--amarelo)}
+.chat-pausa{margin-left:auto;width:36px;height:36px;border-radius:50%;border:1px solid var(--linha);background:none;color:var(--texto-2);font-size:11px;cursor:pointer}
+.chat-msgs{flex:1;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;gap:10px;padding:14px 2px}
+.chat-msgs .msg{animation:entra .35s ease-out both}
+@keyframes entra{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.msg.anexo{display:flex;flex-direction:column;gap:6px}
+.msg .arquivo{display:inline-flex;align-items:center;gap:8px;background:rgba(10,10,11,.12);border-radius:8px;padding:6px 9px;font:600 12.5px/1 var(--f-mono)}
+.digitando{align-self:flex-start;display:flex;gap:5px;padding:14px 16px;background:var(--grafite-2);border:1px solid var(--linha);border-radius:16px;border-bottom-left-radius:4px}
+.digitando i{width:7px;height:7px;border-radius:50%;background:var(--texto-3);animation:pulo 1s infinite}
+.digitando i:nth-child(2){animation-delay:.15s}.digitando i:nth-child(3){animation-delay:.3s}
+@keyframes pulo{0%,60%,100%{transform:none;opacity:.5}30%{transform:translateY(-4px);opacity:1}}
+.msg .acoes span{transition:transform .15s,box-shadow .15s}
+.msg .acoes span.apertou{transform:scale(.94);box-shadow:0 0 0 4px rgba(245,194,0,.35)}
+.msg .ok{color:var(--ok);font-weight:600}
+.chat-input{display:flex;align-items:center;gap:10px;border:1px solid var(--linha);border-radius:999px;padding:8px 8px 8px 16px;background:var(--preto)}
+.chat-campo{flex:1;font-size:14.5px;color:var(--texto-3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.chat-campo.escrevendo{color:var(--texto)}
+.chat-campo.escrevendo::after{content:"";display:inline-block;width:2px;height:1em;background:var(--amarelo);vertical-align:-2px;margin-left:2px;animation:pisca 1s steps(1) infinite}
+@keyframes pisca{50%{opacity:0}}
+.chat-enviar{width:34px;height:34px;border-radius:50%;background:var(--amarelo);color:var(--preto);display:grid;place-items:center;font-weight:700}
+.chat-nota{text-align:center;margin:10px 0 0}
+@media (max-width:480px){.chat-cel{height:560px;border-radius:28px}}
+[id]{scroll-margin-top:80px}
