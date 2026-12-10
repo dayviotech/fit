@@ -48,6 +48,12 @@
 
   // vídeo de demonstração: capítulos
   var video = document.getElementById('video-demo');
+  // vídeo da demonstração: toca sozinho (sem som) quando aparece na tela
+  if (video && 'IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    new IntersectionObserver(function (es) {
+      if (es[0].isIntersecting) video.play().catch(function () {}); else video.pause();
+    }, { threshold: .35 }).observe(video);
+  }
   if (video) {
     var caps = document.querySelectorAll('[data-t]');
     caps.forEach(function (c) {
