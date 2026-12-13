@@ -367,8 +367,17 @@ table.comp{width:100%;border-collapse:collapse;min-width:560px;font-size:15px}
 .duas-cel{display:flex;justify-content:center;gap:20px;align-items:flex-start}
 .duas-cel .cel:last-child{margin-top:60px}
 .lojas{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
-.loja{display:inline-flex;flex-direction:column;justify-content:center;min-height:52px;padding:6px 18px;border-radius:12px;border:1px solid var(--linha);font:600 15px/1.2 var(--f-corpo)}
+.loja{display:inline-flex;align-items:center;gap:12px;min-height:52px;padding:6px 18px 6px 14px;border-radius:12px;border:1px solid var(--linha);font:600 15px/1.2 var(--f-corpo);color:inherit;text-decoration:none}
+.loja svg{width:24px;height:24px;flex:none}
+.loja .txt{display:flex;flex-direction:column}
 .loja small{font:500 11px/1.2 var(--f-mono);color:var(--texto-3);letter-spacing:.04em}
+a.loja{background:#000;border-color:#000;color:#fff;transition:transform .15s}
+a.loja small{color:#BDBAB2}
+a.loja:hover{transform:translateY(-1px)}
+.loja.breve{opacity:.72}
+.amarelo .loja.breve,.cta-final .loja.breve{border-color:rgba(10,10,11,.3)}
+.amarelo .loja.breve small,.cta-final .loja.breve small{color:rgba(10,10,11,.6)}
+.cta-final .lojas{margin-top:22px}
 .faixa-amarela .loja{border-color:rgba(10,10,11,.3)}
 .faixa-amarela .loja small{color:rgba(10,10,11,.6)}
 
