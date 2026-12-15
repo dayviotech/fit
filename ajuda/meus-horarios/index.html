@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Meus horários, folgas e tempo de deslocamento | Ajuda Dayvio Fit</title>
+<meta name="description" content="Defina os dias e horários em que atende, a duração da aula, o tempo de deslocamento entre alunos e a antecedência mínima. Marque folgas e feriados e veja se dá tempo de chegar no próximo aluno.">
+<link rel="canonical" href="https://fit.dayvio.tech/ajuda/meus-horarios/">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#0A0A0B">
+<meta property="og:type" content="article"><meta property="og:locale" content="pt_BR"><meta property="og:site_name" content="Dayvio Fit">
+<meta property="og:title" content="Meus horários, folgas e tempo de deslocamento | Ajuda Dayvio Fit"><meta property="og:description" content="Defina os dias e horários em que atende, a duração da aula, o tempo de deslocamento entre alunos e a antecedência mínima. Marque folgas e feriados e veja se dá tempo de chegar no próximo aluno."><meta property="og:url" content="https://fit.dayvio.tech/ajuda/meus-horarios/">
+<meta property="og:image" content="https://fit.dayvio.tech/assets/og-dayvio-fit.jpg">
+<link rel="icon" type="image/png" href="/assets/marca/icon-personal.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css?v=20261213a">
+<style>
+.aj{max-width:760px;margin:0 auto;padding:40px 16px 72px}
+.aj-trilha{font:500 13px/1.4 var(--f-mono);letter-spacing:.04em;opacity:.7;margin-bottom:18px}
+.aj-trilha a{color:inherit}
+.aj h1{font:700 clamp(28px,5vw,40px)/1.15 var(--f-display);margin:0 0 14px;text-wrap:balance}
+.aj .aj-resumo{font-size:17px;line-height:1.6;opacity:.85;margin:0 0 8px;max-width:62ch}
+.aj-meta{font:500 13px/1 var(--f-mono);color:var(--amarelo);margin:0 0 28px}
+.aj-video{position:relative;width:min(100%,360px);aspect-ratio:9/19.5;margin:0 auto 40px;border-radius:22px;overflow:hidden;background:#000;border:1px solid rgba(255,255,255,.12)}
+.aj-video iframe,.aj-video video{position:absolute;inset:0;width:100%;height:100%;border:0}
+.aj h2{font:700 22px/1.3 var(--f-display);margin:0 0 18px}
+.aj-passos{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:28px;counter-reset:p}
+.aj-passo{display:grid;grid-template-columns:1fr 200px;gap:20px;align-items:start;padding-bottom:28px;border-bottom:1px solid rgba(255,255,255,.1)}
+.aj-passo:last-child{border-bottom:0}
+.aj-passo h3{font:700 18px/1.35 var(--f-corpo);margin:0 0 8px;display:flex;gap:10px;align-items:baseline}
+.aj-passo h3::before{counter-increment:p;content:counter(p);flex:none;display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--amarelo);color:var(--preto);font:700 14px/1 var(--f-mono)}
+.aj-passo p{margin:0;font-size:16px;line-height:1.65;opacity:.88;max-width:60ch}
+.aj-passo img{width:100%;height:auto;border-radius:14px;border:1px solid rgba(255,255,255,.12);display:block}
+.aj-prox{margin-top:36px;padding:20px;border-radius:var(--raio);background:rgba(245,194,0,.1);border:1px solid rgba(245,194,0,.35)}
+.aj-prox p{margin:0 0 6px;font-size:15px;opacity:.85}
+.aj-prox a{color:var(--amarelo);font-weight:600}
+.aj-ajuda{margin-top:28px;font-size:15px;opacity:.8}
+.aj-ajuda a{color:var(--amarelo)}
+.aj-lista{list-style:none;padding:0;margin:0 0 36px;display:flex;flex-direction:column;gap:12px}
+.aj-lista a{display:flex;gap:14px;align-items:center;padding:16px 18px;border-radius:var(--raio);border:1px solid rgba(255,255,255,.12);color:inherit;text-decoration:none}
+.aj-lista a:hover,.aj-lista a:focus-visible{border-color:var(--amarelo)}
+.aj-lista .n{flex:none;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:var(--amarelo);color:var(--preto);font:700 14px/1 var(--f-mono)}
+.aj-lista strong{display:block;font-size:16px}
+.aj-lista span.r{display:block;font-size:14px;opacity:.7;margin-top:2px}
+@media (max-width:640px){.aj-passo{grid-template-columns:1fr}.aj-passo img{max-width:240px}}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HowTo","name":"Meus horários, folgas e tempo de deslocamento","description":"Defina os dias e horários em que atende, a duração da aula, o tempo de deslocamento entre alunos e a antecedência mínima. Marque folgas e feriados e veja se dá tempo de chegar no próximo aluno.","totalTime":"PT4M","inLanguage":"pt-BR","step":[{"@type":"HowToStep","position":1,"name":"Abra \"Meus horários\"","text":"Na tela Hoje, toque em \"Agenda\" e depois em \"Meus horários\", no topo. É aqui que você diz quando os alunos podem marcar com você.","image":"https://fit.dayvio.tech/ajuda/meus-horarios/img/01.jpg"},{"@type":"HowToStep","position":2,"name":"Monte a semana padrão","text":"Cada dia mostra as faixas em que você atende (ex.: 06:00–12:00 e 16:00–21:00). Toque no + do dia para criar uma faixa, ou em \"Copiar seg para todos\" para repetir a segunda nos outros dias. A chave à direita abre ou fecha o dia inteiro (ex.: domingo \"Fechado\").","image":"https://fit.dayvio.tech/ajuda/meus-horarios/img/02.jpg"},{"@type":"HowToStep","position":3,"name":"Mude uma faixa","text":"Toque numa faixa para mudar o começo e o fim. Em \"Vale para\", escolha se a mudança é só na próxima data (ex.: só na próxima segunda) ou para toda semana. \"Tirar esta faixa\" apaga a faixa.","image":"https://fit.dayvio.tech/ajuda/meus-horarios/img/03.jpg"},{"@type":"HowToStep","position":4,"name":"Ajuste as regras","text":"Em \"Regras\" você define a duração de cada aula, o tempo entre um aluno e outro (o deslocamento até o próximo local) e a antecedência mínima: pedidos em cima da hora ficam bloqueados. Toque na regra para trocar o valor.","image":"https://fit.dayvio.tech/ajuda/meus-horarios/img/04.jpg"},{"@type":"HowToStep","position":5,"name":"Marque folgas e feriados","text":"Em \"Folgas e feriados\", toque em \"+ Adicionar\", escolha de que dia até que dia e escreva o motivo (ex.: Natal, Férias). Nesses dias os alunos não conseguem pedir horário.","image":"https://fit.dayvio.tech/ajuda/meus-horarios/img/05.jpg"},{"@type":"HowToStep","position":6,"name":"Toque em \"Adicionar folga\"","text":"Toque em \"Adicionar folga\". Se já houver aula marcada nesses dias, o app avisa para você remarcar pela Agenda. Para tirar a folga, toque no X ao lado dela.","image":"https://fit.dayvio.tech/ajuda/meus-horarios/img/06.jpg"},{"@type":"HowToStep","position":7,"name":"Salve os horários","text":"Mudou a semana ou as regras? Toque em \"Salvar horários\". Os alunos passam a ver os horários novos na hora de pedir troca ou remarcação.","image":"https://fit.dayvio.tech/ajuda/meus-horarios/img/07.jpg"},{"@type":"HowToStep","position":8,"name":"Veja o tempo de deslocamento","text":"Ao responder um pedido de troca ou marcar um atendimento, o app mostra o \"Tempo entre alunos\": de onde você vem, quanto tempo leva de carro até o próximo local e se sobra ou falta tempo. Assim você não aceita um horário em que não dá para chegar.","image":"https://fit.dayvio.tech/ajuda/meus-horarios/img/08.jpg"}]}</script>
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo" id="topo">
+  <div class="wrap">
+    <a class="logo" href="/" aria-label="Dayvio Fit, página inicial"><img src="/assets/marca/icon-aluno.png" alt="" width="34" height="34"><span>DAYVIO <b>FIT</b></span></a>
+    <nav aria-label="Principal"><ul class="menu"><li><a href="/">Início</a></li><li><a href="/personal/">Para personal trainers</a></li><li><a href="/alunos/">Para alunos</a></li><li><a href="/#funcionalidades">Funcionalidades</a></li><li><a href="/#planos">Planos</a></li><li><a href="/#faq">Perguntas frequentes</a></li></ul></nav>
+    <div class="topo-acoes">
+      <a class="entrar" href="https://app.dayvio.tech">Entrar</a>
+      <a class="btn btn-prim" href="/checkout.html?plano=plus">Começar grátis</a>
+    </div>
+    <button class="abrir-menu" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="gaveta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+<div class="gaveta" id="gaveta" hidden>
+  <div class="gaveta-topo">
+    <a class="logo" href="/"><img src="/assets/marca/icon-aluno.png" alt="" width="34" height="34"><span>DAYVIO <b>FIT</b></span></a>
+    <button class="abrir-menu fechar" type="button" aria-label="Fechar menu" style="display:grid"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </div>
+  <nav aria-label="Menu"><ul><li><a href="/">Início</a></li><li><a href="/personal/">Para personal trainers</a></li><li><a href="/alunos/">Para alunos</a></li><li><a href="/#funcionalidades">Funcionalidades</a></li><li><a href="/#planos">Planos</a></li><li><a href="/#faq">Perguntas frequentes</a></li></ul></nav>
+  <div class="btns">
+    <a class="btn btn-prim" href="/checkout.html?plano=plus">Começar grátis</a>
+    <a class="btn btn-sec" href="https://app.dayvio.tech">Entrar</a>
+  </div>
+</div>
+<main id="conteudo">
+<article class="aj">
+  <nav class="aj-trilha" aria-label="Você está em"><a href="/ajuda/">Central de Ajuda</a> › Para personal trainers</nav>
+  <h1>Meus horários, folgas e tempo de deslocamento</h1>
+  <p class="aj-resumo">Defina os dias e horários em que atende, a duração da aula, o tempo de deslocamento entre alunos e a antecedência mínima. Marque folgas e feriados e veja se dá tempo de chegar no próximo aluno.</p>
+  <p class="aj-meta">Vídeo de 1 min 10 s · 8 passos</p>
+  <div class="aj-video"><video src="previa.mp4" controls playsinline preload="metadata" poster="img/01.jpg"></video></div>
+  <h2>Passo a passo</h2>
+  <ol class="aj-passos">
+    <li class="aj-passo"><div><h3>Abra &quot;Meus horários&quot;</h3><p>Na tela Hoje, toque em &quot;Agenda&quot; e depois em &quot;Meus horários&quot;, no topo. É aqui que você diz quando os alunos podem marcar com você.</p></div><img src="img/01.jpg" alt="Tela do app: Abra &quot;Meus horários&quot;" width="600" loading="lazy"></li>
+    <li class="aj-passo"><div><h3>Monte a semana padrão</h3><p>Cada dia mostra as faixas em que você atende (ex.: 06:00–12:00 e 16:00–21:00). Toque no + do dia para criar uma faixa, ou em &quot;Copiar seg para todos&quot; para repetir a segunda nos outros dias. A chave à direita abre ou fecha o dia inteiro (ex.: domingo &quot;Fechado&quot;).</p></div><img src="img/02.jpg" alt="Tela do app: Monte a semana padrão" width="600" loading="lazy"></li>
+    <li class="aj-passo"><div><h3>Mude uma faixa</h3><p>Toque numa faixa para mudar o começo e o fim. Em &quot;Vale para&quot;, escolha se a mudança é só na próxima data (ex.: só na próxima segunda) ou para toda semana. &quot;Tirar esta faixa&quot; apaga a faixa.</p></div><img src="img/03.jpg" alt="Tela do app: Mude uma faixa" width="600" loading="lazy"></li>
+    <li class="aj-passo"><div><h3>Ajuste as regras</h3><p>Em &quot;Regras&quot; você define a duração de cada aula, o tempo entre um aluno e outro (o deslocamento até o próximo local) e a antecedência mínima: pedidos em cima da hora ficam bloqueados. Toque na regra para trocar o valor.</p></div><img src="img/04.jpg" alt="Tela do app: Ajuste as regras" width="600" loading="lazy"></li>
+    <li class="aj-passo"><div><h3>Marque folgas e feriados</h3><p>Em &quot;Folgas e feriados&quot;, toque em &quot;+ Adicionar&quot;, escolha de que dia até que dia e escreva o motivo (ex.: Natal, Férias). Nesses dias os alunos não conseguem pedir horário.</p></div><img src="img/05.jpg" alt="Tela do app: Marque folgas e feriados" width="600" loading="lazy"></li>
+    <li class="aj-passo"><div><h3>Toque em &quot;Adicionar folga&quot;</h3><p>Toque em &quot;Adicionar folga&quot;. Se já houver aula marcada nesses dias, o app avisa para você remarcar pela Agenda. Para tirar a folga, toque no X ao lado dela.</p></div><img src="img/06.jpg" alt="Tela do app: Toque em &quot;Adicionar folga&quot;" width="600" loading="lazy"></li>
+    <li class="aj-passo"><div><h3>Salve os horários</h3><p>Mudou a semana ou as regras? Toque em &quot;Salvar horários&quot;. Os alunos passam a ver os horários novos na hora de pedir troca ou remarcação.</p></div><img src="img/07.jpg" alt="Tela do app: Salve os horários" width="600" loading="lazy"></li>
+    <li class="aj-passo"><div><h3>Veja o tempo de deslocamento</h3><p>Ao responder um pedido de troca ou marcar um atendimento, o app mostra o &quot;Tempo entre alunos&quot;: de onde você vem, quanto tempo leva de carro até o próximo local e se sobra ou falta tempo. Assim você não aceita um horário em que não dá para chegar.</p></div><img src="img/08.jpg" alt="Tela do app: Veja o tempo de deslocamento" width="600" loading="lazy"></li>
+  </ol>
+  
+  <p class="aj-ajuda">Ficou com dúvida? Chame no <a href="https://wa.me/5511975099042">WhatsApp (11) 97509-9042</a> ou escreva para <a href="mailto:contato@dayvio.tech">contato@dayvio.tech</a>.</p>
+</article>
+</main>
+<footer class="rodape">
+  <div class="wrap">
+    <div class="rodape-grade">
+      <div class="sobre">
+        <a class="logo" href="/"><img src="/assets/marca/icon-aluno.png" alt="" width="34" height="34"><span>DAYVIO <b>FIT</b></span></a>
+        <p>Gestão para personal trainers e app de treino para os alunos. Um produto da <a href="https://www.dayvio.tech">Dayvio Tech</a>.</p>
+      </div>
+      <div>
+        <h2>Produto</h2>
+        <ul>
+          <li><a href="/alunos/">Dayvio Fit</a></li>
+          <li><a href="/personal/">Dayvio Fit Personal</a></li>
+          <li><a href="/#funcionalidades">Funcionalidades</a></li>
+          <li><a href="/#planos">Planos</a></li>
+          <li><a href="https://app.dayvio.tech">Minha assinatura</a></li>
+          <li><a href="https://play.google.com/store/apps/details?id=tech.dayvio.fit.personal" target="_blank" rel="noopener">Personal na Google Play</a></li>
+          <li><a href="https://apps.apple.com/br/app/dayvio-fit-personal/id6845535520" target="_blank" rel="noopener">Personal na App Store</a></li>
+          <li><a href="https://play.google.com/store/apps/details?id=tech.dayvio.fit" target="_blank" rel="noopener">Aluno na Google Play</a></li>
+          <li><a href="https://apps.apple.com/br/app/dayvio-fit/id6845535207" target="_blank" rel="noopener">Aluno na App Store</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Suporte</h2>
+        <ul>
+          <li><a href="https://wa.me/5511975099042?text=Ol%C3%A1!%20Tenho%20uma%20d%C3%BAvida%20sobre%20o%20Dayvio%20Fit.">WhatsApp</a></li>
+          <li><a href="mailto:contato@dayvio.tech">contato@dayvio.tech</a></li>
+          <li><a href="/#faq">Perguntas frequentes</a></li>
+          <li><a href="/excluir-conta.html">Excluir conta</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Institucional</h2>
+        <ul>
+          <li><a href="https://www.dayvio.tech">Sobre a Dayvio Tech</a></li>
+          <li><a href="/privacidade.html">Política de Privacidade</a></li>
+          <li><a href="/termos.html">Termos de Uso</a></li>
+          <li><a href="https://www.youtube.com/@dayviotech">YouTube</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="rodape-base">
+      <span>© 2026 Dayvio Tecnologia Ltda</span>
+      <span>Dayvio Fit é um produto da <a href="https://www.dayvio.tech">Dayvio Tech</a></span>
+    </div>
+  </div>
+</footer>
+<script src="/assets/site.js?v=20261210i" defer></script>
+</body>
+</html>
